@@ -11,3 +11,11 @@ __pycache__/
 venv/
 *.log
 .mypy_cache/
+
+# Android build files
+.gradle/
+.kotlin/
+build/
+local.properties
+*.apk
+*.keystore
