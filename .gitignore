@@ -1,0 +1,13 @@
+# Private: bus share code, pickup location (created by setup.py)
+config.json
+
+# Passwords and tokens
+.env
+
+# Generated files
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+.mypy_cache/
